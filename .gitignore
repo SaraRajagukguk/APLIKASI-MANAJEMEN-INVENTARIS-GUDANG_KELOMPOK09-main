@@ -1,0 +1,15 @@
+
+# NetBeans private configuration
+/nbproject/private/
+
+# Compiled Java files
+/build/
+/dist/
+*.class
+
+# NetBeans temporary files
+/.netbeans_automatic_build
+/.netbeans_update_resources
+
+# IDE temporary files
+*.log
